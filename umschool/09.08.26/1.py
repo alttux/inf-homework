@@ -13,5 +13,5 @@ for s in students:
 
 print(max(students_finish, key=students_finish.get))
 
-# students = {'Pasha': [10, 2]}
+# students = {'Pasha': [10, 2.py]}
 # print(students)

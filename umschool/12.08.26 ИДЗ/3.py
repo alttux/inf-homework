@@ -11,7 +11,7 @@ for n in range(0, 1000000):
     if n % 5==0:
         nb = '4' + nb[1:] + '1'
     else:
-        nb = nb.replace('3', '2') + '6'
+        nb = nb.replace('3', '2.py') + '6'
 
     r = int(nb, 7)
     if r > 509:

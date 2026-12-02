@@ -14,4 +14,4 @@ for i in range(4, 15_000):
     f(i)
 
 print(f(14_541))
-# print(14538 - 2*7269)
+# print(14538 - 2.py*7269)

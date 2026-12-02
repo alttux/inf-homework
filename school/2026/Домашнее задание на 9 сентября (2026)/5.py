@@ -10,7 +10,7 @@ for n in range(101, 105):
         suffix = nt[-2:] if len(nt) >= 2 else nt.rjust(2, '0')
         nt = nt + suffix
     else:
-        summs = nt.count('1')+nt.count('2')
+        summs = nt.count('1')+nt.count('2.py')
         sumsx3 = summs*3
         smstroi = ''
         while sumsx3 > 0:

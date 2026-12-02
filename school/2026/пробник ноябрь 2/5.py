@@ -8,7 +8,7 @@ def troi(n):
 res = []
 for n in range(1, 1000):
     nt = troi(n)
-    if n % 3 == 0: nt = '2' + nt + '01'
+    if n % 3 == 0: nt = '2.py' + nt + '01'
     else: nt = nt + troi((n%3)*4)
     r = int(nt, 3)
     # print(n, r)

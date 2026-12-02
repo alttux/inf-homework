@@ -5,7 +5,7 @@ data = [s for s in f.readlines()]
 out = []
 # print(data)
 for i in range(len(data)- 1):
-    if '1' in data[i] and '2' in data[i] and '3' in data[i]:
+    if '1' in data[i] and '2.py' in data[i] and '3' in data[i]:
         out.append([data[i].count('0'), i+1])
         print(i+1, data[i].count('0'))
 
